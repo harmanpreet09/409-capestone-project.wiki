@@ -100,3 +100,19 @@ Image
 * Pending
 * Under Process
 * Completed
+
+### Pet Advice
+* Access helpful tips on pet care through the Pet Advice page.
+* Navigate to the Pet Advice Page:
+* Click the "Pet Advice" link in the navigation bar.
+* Read Tips and Guidelines:
+* Browse through advice on pet health, diet, training, and general care.
+
+###  Contact Us
+* Reach out to the PawMatch team with your questions or feedback.
+* Navigate to the Contact Us Page:
+* Click the "Contact Us" link in the navigation bar.
+* Submit Your Inquiry:
+* Fill in your Name, Email, and Message in the form.
+* Submit the Form:
+* Click "Submit". Your inquiry will be reviewed by the PawMatch team.

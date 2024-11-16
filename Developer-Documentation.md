@@ -86,4 +86,34 @@ npm start
 http://localhost:4000
 
 ```
+You should now be able to interact with the PawMatch platform locally. The homepage will load, and you can begin browsing pets, signing up, logging in, and submitting adoption applications.
 
+# Project Folder Structure
+```
+├── db/
+├── node_modules/
+├── public/
+│   ├── images/
+│   ├── browsepage.html
+│   ├── browsepet.js
+│   ├── checkstatus.js
+│   ├── contact.js
+│   ├── contactus.html
+│   ├── custom form.js
+│   ├── home.html
+│   ├── how-to.html
+│   ├── index.html
+│   ├── login.html
+│   ├── login.js
+│   ├── petadvice.html
+│   ├── signup.html
+│   ├── signup.js
+│   ├── status.html
+│   └── style.css
+├── .env
+├── .gitignore
+├── package-lock.json
+├── package.json
+├── README.md
+└── server.js
+```

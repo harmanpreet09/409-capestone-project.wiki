@@ -134,3 +134,35 @@ You should now be able to interact with the PawMatch platform locally. The homep
 ### Database Interaction:
 
 * Contains SQL queries to interact with the users, pets, and adoption_requests tables, including inserting, updating, and retrieving data from MySQL.
+
+# Database Schema
+
+The PawMatch platform uses a MySQL database to store information about users, pets, and adoption requests. Below is an overview of the table structure:
+
+### users Table:
+```
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+```
+
+### pets Table:
+
+
+```
+CREATE TABLE pets (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    breed VARCHAR(255),
+    size ENUM('small', 'medium', 'large'),
+    age INT,
+    image_url VARCHAR(255),
+    available BOOLEAN DEFAULT TRUE
+);
+
+```

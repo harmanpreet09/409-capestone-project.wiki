@@ -55,6 +55,9 @@ Install MySQL:
 In the 409-capestone-project folder, there is a .env file containing placeholders for MySQL credentials. Open the file and configure it with your MySQL setup:
 
 `DB_HOST=localhost
+
 DB_USER=root
+
 DB_PASSWORD=root
+
 DB_NAME=pawmatch`

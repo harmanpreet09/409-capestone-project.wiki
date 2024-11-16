@@ -28,3 +28,33 @@ Open a terminal or command prompt and navigate to the project folder
 
 * Install Node.js Dependencies
 Install the necessary Node.js dependencies (like Express, mysql2, etc.) using the following command:`npm install`
+
+# Set Up the MySQL Database with MAMP
+Install and Configure MAMP:
+
+Download and install MAMP from MAMP Official Website.
+Open MAMP and start the MySQL server.
+Note the port number (default: 3306) and root user credentials (root for both username and password).
+
+
+# Using MySQL (Direct Installation)
+Install MySQL:
+
+* Download and install MySQL Server from [MySQL Community Downloads](https://dev.mysql.com/downloads/).
+* Ensure the MySQL service is running on your system.
+* Create the Database:
+* Open MySQL Workbench or use the MySQL CLI.
+* Create a new database named pawmatch by running the following SQL command
+`CREATE DATABASE pawmatch;`
+
+# Import the Database Tables:
+
+* Locate the /db folder in the project directory, which contains the SQL files required for the database schema and data.
+
+# Set Up Environment Variables
+In the 409-capestone-project folder, there is a .env file containing placeholders for MySQL credentials. Open the file and configure it with your MySQL setup:
+
+`DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=root
+DB_NAME=pawmatch`

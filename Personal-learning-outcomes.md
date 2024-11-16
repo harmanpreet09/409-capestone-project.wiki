@@ -51,4 +51,25 @@ This feature required knowledge of protected routes, user authentication, and fr
 Description
 This feature automates the progression of adoption application statuses using a cron job, reducing manual workload for administrators and ensuring timely updates for applicants.
 
+### Research Overview
+Research focused on using Node.js with the node-cron library to automate application status transitions without manual intervention.
+
+### Key Research Areas
+
+* Automating Repetitive Tasks with Cron: Studied cron jobs and their use in automating backend processes at regular intervals.
+* Time-Based Status Updates: Researched applying rules to update the status of applications based on time elapsed since submission.
+* System Efficiency: Focused on reducing manual workload by implementing automated updates, contributing to operational efficiency.
+
+### Key Learning Outcomes
+
+* Server-Side Automation: Configured a cron job using Node.js and node-cron to automate application status updates at regular intervals.
+* Workflow Optimization: Automated status changes to improve the application’s operational efficiency.
+* Status Management: Defined rules to move applications from "Pending" to "Under Process" and finally to "Completed" based on specific time intervals.
+
+### Implementation Insights
+* Scheduled Status Updates: Configured a cron job to run every minute, updating adoption request statuses as needed.
+Status Transition Rules:
+* Applications move from "Pending" to "Under Process" if they remain pending for over 30 seconds.
+* Applications move from "Under Process" to "Completed" if they remain in that status for over 1 minute.
+Logging and Monitoring: Added logging to track the number of status updates performed by each cron job, making it easier to monitor and troubleshoot tasks.
 

@@ -166,3 +166,17 @@ CREATE TABLE pets (
 );
 
 ```
+
+```
+CREATE TABLE adoption_requests (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT,
+    pet_id INT,
+    status ENUM('Pending', 'Under Process', 'Completed'),
+    request_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id),
+    FOREIGN KEY (pet_id) REFERENCES pets(id)
+);
+
+```
+

@@ -117,3 +117,20 @@ You should now be able to interact with the PawMatch platform locally. The homep
 ├── README.md
 └── server.js
 ```
+
+# Backend
+
+* Server File (server.js)
+* The server.js file contains the following key components
+
+### API Routes:
+
+* Handles user registration, login, pet browsing, and adoption requests.
+### Controllers and Logic:
+
+* User Management: Processes user signup, login, and session handling.
+* Pet Management: Fetches pet data from the MySQL database and applies search filters (e.g., breed, size, and age).
+* Adoption Requests: Manages the submission of adoption requests and stores them in the adoption_requests table.
+### Database Interaction:
+
+* Contains SQL queries to interact with the users, pets, and adoption_requests tables, including inserting, updating, and retrieving data from MySQL.

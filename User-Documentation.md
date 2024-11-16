@@ -37,3 +37,27 @@ Log in to access features like pet browsing and adoption status tracking.
 * Provide the Email and Password you used during signup.
 * Submit the Form:
 * Click "Submit". Upon successful login, you will be redirected to the homepage.
+
+### Browse Available Pets
+The platform lets you explore pets available for adoption.
+
+* Navigate to the Browse Page:
+* Click the "Browse Pets" link in the navigation bar.
+* View Pet Listings:
+Each pet is displayed with details such as:
+Name
+Breed
+Size (Small, Medium, Large)
+Age
+Image
+
+* Filter by Criteria:
+Use the dropdown filters for:
+Breed
+Size
+Age
+Location
+The listings will dynamically update based on your selected filters.
+View Pet Details:
+
+Click on a pet card to view detailed information about the pet.

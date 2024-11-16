@@ -90,3 +90,13 @@ Image
 * Fill out your Name, Email, and Message as described in Option 1.
 * Submit the Form:
 * Click "Submit" to send your request. A confirmation message will appear.
+
+### Track Your Adoption Application
+* Check the status of your submitted adoption requests.
+* Navigate to the Application Status Page:
+* Click "Application Status" in the navigation bar.
+* View Application Status:
+* The status of your requests will be displayed as:
+* Pending
+* Under Process
+* Completed

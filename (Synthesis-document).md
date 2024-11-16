@@ -55,29 +55,29 @@ Skill Overview: JavaScript is a powerful tool for adding interactivity to web pa
 
 ## Node.js
 Skill Overview: Node.js is a runtime environment for executing JavaScript on the server side. It is crucial for building the backend of a web application, handling API endpoints, managing databases, and implementing server-side logic.
-###Application in PawMatch:
+## #Application in PawMatch:
 * Server Setup: Node.js was used to set up the backend server for PawMatch, enabling interaction between the frontend and the database.
 ### API Endpoints:
 *Created routes for features such as filtering pets (/api/filterPets), fetching locations (/api/locations), and checking application statuses (/api/checkStatus).
-*Implemented user authentication routes, including signup, login, and logout.
-*Session Management: Leveraged Express.js middleware in Node.js to manage user sessions for authentication and personalization.
+* Implemented user authentication routes, including signup, login, and logout.
+* Session Management: Leveraged Express.js middleware in Node.js to manage user sessions for authentication and personalization.
 ###Cron Jobs:
-*Used Node.js with the node-cron package to automate adoption request status updates at regular intervals.
+* Used Node.js with the node-cron package to automate adoption request status updates at regular intervals.
 *Automated the transition of applications from "Pending" to "Under Process" and finally to "Completed" without manual intervention.
 ###Error Handling:
-*Node.js allowed for robust error handling across all routes, ensuring meaningful feedback was sent to the frontend in case of issues.
+* Node.js allowed for robust error handling across all routes, ensuring meaningful feedback was sent to the frontend in case of issues.
 
 
 ## Bootstrap
 Skill Overview: Bootstrap is a popular CSS framework that provides pre-built components and responsive design utilities. It simplifies the process of designing consistent and mobile-friendly layouts.
-###Application in PawMatch:
+### Application in PawMatch:
 *Form and Button Styling: Bootstrap classes were used to style forms, buttons, and modals, giving them a uniform look across the application.
-*Grid Layouts: The Bootstrap grid system was instrumental in creating a responsive layout, particularly in displaying pet listings as cards within a grid structure.
-*Modals: Bootstrap’s modal components were used to display additional information about each pet, creating a seamless, pop-up style interaction for users.
+* Grid Layouts: The Bootstrap grid system was instrumental in creating a responsive layout, particularly in displaying pet listings as cards within a grid structure.
+* Modals: Bootstrap’s modal components were used to display additional information about each pet, creating a seamless, pop-up style interaction for users.
 
 1.6 Database Fundamentals
 Skill Overview: Understanding database fundamentals is essential for storing and managing data effectively in any application. Skills in SQL and database design were applied to create a robust backend for PawMatch.
-###Application in PawMatch:
-*Data Storage: A MySQL database was used to store user information, pet data, application statuses, and contact messages. Tables were designed to handle relational data efficiently.
-*Querying Data: SQL queries were essential for retrieving filtered pet data based on user criteria, checking application statuses, and saving adoption requests.
-*Security: Database skills helped ensure data security and integrity, particularly through secure password storage using hashing (bcrypt) and session management.
+### Application in PawMatch:
+* Data Storage: A MySQL database was used to store user information, pet data, application statuses, and contact messages. Tables were designed to handle relational data efficiently.
+* Querying Data: SQL queries were essential for retrieving filtered pet data based on user criteria, checking application statuses, and saving adoption requests.
+* Security: Database skills helped ensure data security and integrity, particularly through secure password storage using hashing (bcrypt) and session management.

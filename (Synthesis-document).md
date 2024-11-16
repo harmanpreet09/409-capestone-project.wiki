@@ -55,7 +55,7 @@ Skill Overview: JavaScript is a powerful tool for adding interactivity to web pa
 
 ## Node.js
 Skill Overview: Node.js is a runtime environment for executing JavaScript on the server side. It is crucial for building the backend of a web application, handling API endpoints, managing databases, and implementing server-side logic.
-## #Application in PawMatch:
+### Application in PawMatch:
 * Server Setup: Node.js was used to set up the backend server for PawMatch, enabling interaction between the frontend and the database.
 ### API Endpoints:
 *Created routes for features such as filtering pets (/api/filterPets), fetching locations (/api/locations), and checking application statuses (/api/checkStatus).

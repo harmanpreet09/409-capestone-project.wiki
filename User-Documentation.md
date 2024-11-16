@@ -61,3 +61,32 @@ The listings will dynamically update based on your selected filters.
 View Pet Details:
 
 Click on a pet card to view detailed information about the pet.
+
+### Apply for Adoption
+Submit an adoption request directly through the platform. You can do this in two ways: by navigating to the How To page or directly from the modal when viewing a pet.
+
+### Option 1: 
+* Navigate to the How To Page
+* Click the "How To" Link:
+* Use the navigation bar to access the How To page.
+* Fill Out the Adoption Request Form:
+* Provide your Name, Email, and a brief Message explaining why you'd like to adopt the pet.
+* Submit the Form:
+* Click "Submit" to send your adoption request. A confirmation message will appear.
+
+### Option 2: Apply via the Modal
+* Select a Pet:
+* On the Browse Pets page, click on a pet card to open the modal containing detailed information about the pet.
+* View Pet Details in the Modal:
+* The modal displays information such as the pet's:
+Name
+Breed
+Size
+Age
+Image
+* Click "Apply for Adoption":
+* In the modal, click the "Apply for Adoption" button. You will be redirected to the adoption request form.
+* Complete the Adoption Request Form:
+* Fill out your Name, Email, and Message as described in Option 1.
+* Submit the Form:
+* Click "Submit" to send your request. A confirmation message will appear.

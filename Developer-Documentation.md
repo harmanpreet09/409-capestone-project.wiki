@@ -45,7 +45,15 @@ Install MySQL:
 * Create the Database:
 * Open MySQL Workbench or use the MySQL CLI.
 * Create a new database named pawmatch by running the following SQL command
-`CREATE DATABASE pawmatch;`
+
+```
+CREATE
+
+DATABASE
+
+pawmatch; 
+
+```
 
 # Import the Database Tables:
 
@@ -54,10 +62,13 @@ Install MySQL:
 # Set Up Environment Variables
 In the 409-capestone-project folder, there is a .env file containing placeholders for MySQL credentials. Open the file and configure it with your MySQL setup:
 
-`DB_HOST=localhost
+```
+DB_HOST=localhost
 
 DB_USER=root
 
 DB_PASSWORD=root
 
-DB_NAME=pawmatch`
+DB_NAME=pawmatch
+
+```

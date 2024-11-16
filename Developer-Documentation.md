@@ -72,3 +72,18 @@ DB_PASSWORD=root
 DB_NAME=pawmatch
 
 ```
+# Start the Node.js Backend
+After setting up the database and environment variables, start the Node.js backend by running
+
+```
+npm start
+
+```
+
+# Open your browser and navigate to:
+
+```
+http://localhost:4000
+
+```
+

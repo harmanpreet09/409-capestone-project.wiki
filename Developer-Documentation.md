@@ -166,7 +166,7 @@ CREATE TABLE pets (
 );
 
 ```
-
+### adoption_requests Table:
 ```
 CREATE TABLE adoption_requests (
     id INT AUTO_INCREMENT PRIMARY KEY,

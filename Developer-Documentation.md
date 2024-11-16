@@ -27,6 +27,4 @@ Clone the repository to your local system using the following command in your te
 Open a terminal or command prompt and navigate to the project folder
 
 * Install Node.js Dependencies
-Install the necessary Node.js dependencies (like Express, mysql2, etc.) using the following command:
-
-`npm install`
+Install the necessary Node.js dependencies (like Express, mysql2, etc.) using the following command:`npm install`

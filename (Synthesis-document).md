@@ -75,7 +75,7 @@ Skill Overview: Bootstrap is a popular CSS framework that provides pre-built com
 * Grid Layouts: The Bootstrap grid system was instrumental in creating a responsive layout, particularly in displaying pet listings as cards within a grid structure.
 * Modals: Bootstrap’s modal components were used to display additional information about each pet, creating a seamless, pop-up style interaction for users.
 
-### Database Fundamentals
+## Database Fundamentals
 Skill Overview: Understanding database fundamentals is essential for storing and managing data effectively in any application. Skills in SQL and database design were applied to create a robust backend for PawMatch.
 ### Application in PawMatch:
 * Data Storage: A MySQL database was used to store user information, pet data, application statuses, and contact messages. Tables were designed to handle relational data efficiently.

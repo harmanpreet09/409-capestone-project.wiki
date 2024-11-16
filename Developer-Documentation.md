@@ -5,7 +5,7 @@ PawMatch is a pet adoption platform designed to enable users to browse pets, app
 * Frontend: HTML, CSS, Bootstrap
 * Backend: Node.js, Express
 * Database: MySQL (for storing users, pets, and adoption data)
-* File Sharing: The project is hosted on GitHub and can be cloned for local setup.
+* File Sharing: The project is hosted on GitHub and can be cloned for local setup link https://github.com/harmanpreet09/409-capestone-project.
 
 # How to Set Up the Project Locally
 
@@ -27,7 +27,11 @@ Clone the repository to your local system using the following command in your te
 Open a terminal or command prompt and navigate to the project folder
 
 * Install Node.js Dependencies
-Install the necessary Node.js dependencies (like Express, mysql2, etc.) using the following command:`npm install`
+Install the necessary Node.js dependencies (like Express, mysql2, etc.) using the following command:
+```
+npm install
+
+```
 
 # Set Up the MySQL Database with MAMP
 Install and Configure MAMP:
@@ -137,7 +141,7 @@ You should now be able to interact with the PawMatch platform locally. The homep
 
 # Database Schema
 
-The PawMatch platform uses a MySQL database to store information about users, pets, and adoption requests. Below is an overview of the table structure:
+The PawMatch platform uses a MySQL database to store information about users, pets, and adoption requests. Below is an overview of the table structure. Also database files are in db folder
 
 ### users Table:
 ```
@@ -179,4 +183,7 @@ CREATE TABLE adoption_requests (
 );
 
 ```
+
+Sharing the Project
+The PawMatch Project is hosted on GitHub and can be cloned using the repository link provided. Follow the steps in the setup guide above to run the project locally.
 

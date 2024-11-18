@@ -19,4 +19,6 @@ The journey began by researching the challenges adopters face in the pet adoptio
 ### Development
 PawMatch was built using HTML, CSS, JavaScript, and Bootstrap for a responsive and visually appealing frontend, while the backend was powered by Node.js and SQL for secure data management. Key features included advanced search and filter options for breed, size, and location, along with Google Maps API integration to enable location-based pet searches. By focusing on the needs highlighted through user personas, the platform prioritized accessibility and user-friendly functionality.
 
+### Testing and Deployment
 
+The platform underwent rigorous usability testing to refine navigation, form submissions, and filter functionality. Feedback from testers was incorporated to resolve minor issues and optimize the overall user experience. Once finalized, the project was deployed live on Render, providing a reliable and accessible platform for adopters. PawMatch now bridges the gap between adopters and pets, delivering an efficient and compassionate adoption experience.

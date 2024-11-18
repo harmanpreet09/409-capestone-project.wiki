@@ -22,3 +22,7 @@ Once the problems and user needs were clear, I began the development process. I 
 ### Testing and Deployment
 
 After completing the development phase, I conducted extensive testing to ensure the platform was both functional and intuitive. Testers provided valuable feedback on the navigation, search filters, and form submissions, which allowed me to make refinements and resolve minor issues. Once I was satisfied with the platform’s performance, I deployed it live on Render. This hosting platform provided a reliable environment where users could access PawMatch seamlessly.
+
+# image list
+
+* harman_profile_img.png(1200 by 1200)

@@ -26,3 +26,4 @@ After completing the development phase, I conducted extensive testing to ensure 
 # image list
 
 * harman_profile_img.png(1200 by 1200)
+* harman_mockup.png (2400 by 1260)
